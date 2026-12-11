@@ -1,8 +1,8 @@
-name = "sub-worker"
+name = "cf-workers-sub"
 main = "_worker.js"
 compatibility_date = "2025-07-23"
 keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = "7dbef248fcc547d39689967f91f5f46f"					#KV据库id
+[[kv_namespaces]]
+binding = "KV"			#KV绑定名默认不可修改
+id = "208814d3f15742c89fd5d61ae0c373db"					#KV据库id
